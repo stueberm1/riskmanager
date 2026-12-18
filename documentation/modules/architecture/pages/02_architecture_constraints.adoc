@@ -3,6 +3,18 @@ ifndef::imagesdir[:imagesdir: ../images]
 [[section-architecture-constraints]]
 == Architecture Constraints
 
+[[technical-constraints]]
+=== Technical constraints
+[cols="1,3" options="header"]
+|===
+| Constraint | Motivation/Description
+| Java 25 and higher |
+| Spring-boot 4     |
+| Asciidoc for project documentation |
+| Antora for documentation publishing |
+|===
+
+
 [[programming-conventions]]
 ===  Conventions
 
@@ -14,4 +26,6 @@ only. So they can decide to switch to a new version or not as it matches the own
 | On breaking API changes we keep the api before at least for half a year | It is more complicate to maintain two or more
 versions of an api in parallel, but it is harder to enforce clients to take all API changes as soon they got released.
 We try to avoid breaking changes, but in the beginning they can occur more often, then the system get more experience.
+| The projct and documentation language is english | English is in the world of computer engineering a wide-spreaded language. This allows people from everywhere in the world to use the system and to contribute content
+| Markdown javadoc for API-description | Markdown makes it easier to crate full meaning API-descriptions with examples. This new feature of the java-plattform requires to use either "classic" javadoc or markdown. An mix is not senseful
 |===

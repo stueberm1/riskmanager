@@ -1,0 +1,17 @@
+ifndef::imagesdir[:imagesdir: ../../images]
+
+=== Documentation concept
+
+==== Structure of documentation
+
+.Organization of the different documentations delivered with the system
+image::08_concepts/documentation/documentation-structure.drawio.png[Documentation structure]
+
+==== Requirements documentation
+
+TBD
+
+==== Architecture documentation
+
+.Structure of the systems architecture documentation (this document)
+image::08_concepts/documentation/architecture-doc-structure.drawio.png[architecture documentation structure]
