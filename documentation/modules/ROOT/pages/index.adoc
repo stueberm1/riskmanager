@@ -1,0 +1,7 @@
+= Technical documentation
+
+This Topic organizes the documentations close to the current release or milestone including
+
+. realized or close to realization planned xref:architecture:01_introduction_and_goals.adoc[Architectural concepts and system structure]
+. Current module description including APIs
+. User Handbooks as far as suitable
