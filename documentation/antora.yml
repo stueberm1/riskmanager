@@ -1,0 +1,22 @@
+name: risk-manager
+title: risk-manager
+version: 0.1
+nav:
+- modules/architecture/nav.adoc
+asciidoc:
+  attributes:
+    toc-title: table of contents
+
+    # enable table-of-contents
+    toc: left
+    toclevels: 4
+
+    
+ext:
+  collector:
+    run: 
+    - command: mvn javadoc:javadoc
+    scan:
+      clean: true
+      dir: target/apidocs
+      into: modules/api/attachments
