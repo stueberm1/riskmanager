@@ -1,0 +1,19 @@
+name: Trigger Antora Docs Build
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'documentation/**'
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch event to riskmanager-docs
+        uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.DOCS_DISPATCH_TOKEN }}
+          repository: stueberm1/riskmanager-docs
+          event-type: update-docs
