@@ -2,7 +2,7 @@ ifndef::imagesdir[:imagesdir: ../../../images]
 === White box Overall System
 
 .System-overview
-image::05_building_block_view/level1-overall-system-whitebox.drawio.png[system view]
+image::05_building_block_view/level1-overall-system-whitebox.drawio.svg[system view]
 
 
 Motivation::
