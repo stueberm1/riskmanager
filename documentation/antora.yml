@@ -17,7 +17,8 @@ ext:
   collector:
     run: 
     - command: test-compile mvn javadoc:aggregate
+      dir: ..
     scan:
       clean: true
-      dir: ../target/apidocs
+      dir: ../target/reports/apidocs
       into: modules/api/attachments
