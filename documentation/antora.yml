@@ -16,8 +16,8 @@ asciidoc:
 ext:
   collector:
     run: 
-    - command: mvn javadoc:javadoc
+    - command: test-compile mvn javadoc:aggregate
     scan:
       clean: true
-      dir: target/apidocs
+      dir: ../target/apidocs
       into: modules/api/attachments
