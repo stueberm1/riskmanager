@@ -3,6 +3,7 @@ title: risk-manager
 version: 0.1
 nav:
 - modules/architecture/nav.adoc
+- modules/api/nav.adoc
 asciidoc:
   attributes:
     toc-title: table of contents
